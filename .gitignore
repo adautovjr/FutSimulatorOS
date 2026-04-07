@@ -1,0 +1,138 @@
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.log
+*.db
+*.cache
+*.pdb
+*.mdb
+*.opendb
+*.mdb
+debug*/
+Release*/
+*.exe
+*.dll
+*.tmp
+*.log
+*.vs/
+*.DS_Store
+.idea/
+.vscode/
+*.userprefs
+*.suo
+_TestResults/
+*.dbmdl
+*.bak
+*.backup
+*.swp
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.obj
+*.o
+*.gch
+*.pch
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*_i.asm
+*.cache
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.exe
+*.dll
+*.lib
+*.app
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.appinstaller
+*.deb
+*.rpm
+*.zip
+*.7z
+*.tar.gz
+*.tar
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Mono Auto Generated Files
+mono_crash.*
+
+# Build results
+[Bb]uild/
+[Dd]ebug*/
+[Rr]elease*/
+
+# Visual Studio profiler
+*.vsp
+*.vspx
+*.sap
+
+# Visual Studio Code workspace
+.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Others
+*.publish.xml
+publish/
+
+# DotCover
+*.dotCover
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Files built by Visual Studio
+*.cache
+*.log
+*.vspscc
+*.vssscc
+
+# Packages
+*.nupkg
+.nuget/
+
+# Rider
+.idea/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Local history for Rider
+.idea/**/history/
+
+# Windows image file caches
+Thumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/

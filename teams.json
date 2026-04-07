@@ -1,0 +1,196 @@
+{
+  "Teams": [
+    {
+      "Id": "athletico-pr",
+      "Name": "Athletico-PR",
+      "Country": "Brazil",
+      "State": "PR",
+      "Shield": "PR",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "atletico-mg",
+      "Name": "Atlético-MG",
+      "Country": "Brazil",
+      "State": "MG",
+      "Shield": "MG",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "bahia",
+      "Name": "Bahia",
+      "Country": "Brazil",
+      "State": "BA",
+      "Shield": "BA",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "botafogo",
+      "Name": "Botafogo",
+      "Country": "Brazil",
+      "State": "RJ",
+      "Shield": "RJ",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "ceara",
+      "Name": "Ceará",
+      "Country": "Brazil",
+      "State": "CE",
+      "Shield": "CE",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "corinthians",
+      "Name": "Corinthians",
+      "Country": "Brazil",
+      "State": "SP",
+      "Shield": "SP",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "criciuma",
+      "Name": "Criciúma",
+      "Country": "Brazil",
+      "State": "SC",
+      "Shield": "SC",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "cruzeiro",
+      "Name": "Cruzeiro",
+      "Country": "Brazil",
+      "State": "MG",
+      "Shield": "MG",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "cuiaba",
+      "Name": "Cuiabá",
+      "Country": "Brazil",
+      "State": "MT",
+      "Shield": "MT",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "flamengo",
+      "Name": "Flamengo",
+      "Country": "Brazil",
+      "State": "RJ",
+      "Shield": "RJ",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "fluminense",
+      "Name": "Fluminense",
+      "Country": "Brazil",
+      "State": "RJ",
+      "Shield": "RJ",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "fortaleza",
+      "Name": "Fortaleza",
+      "Country": "Brazil",
+      "State": "CE",
+      "Shield": "CE",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "gremio",
+      "Name": "Grêmio",
+      "Country": "Brazil",
+      "State": "RS",
+      "Shield": "RS",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "internacional",
+      "Name": "Internacional",
+      "Country": "Brazil",
+      "State": "RS",
+      "Shield": "RS",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "juventude",
+      "Name": "Juventude",
+      "Country": "Brazil",
+      "State": "RS",
+      "Shield": "RS",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "palmeiras",
+      "Name": "Palmeiras",
+      "Country": "Brazil",
+      "State": "SP",
+      "Shield": "SP",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "red-bull-bragantino",
+      "Name": "Red Bull Bragantino",
+      "Country": "Brazil",
+      "State": "SP",
+      "Shield": "SP",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "sao-paulo",
+      "Name": "São Paulo",
+      "Country": "Brazil",
+      "State": "SP",
+      "Shield": "SP",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "vasco",
+      "Name": "Vasco",
+      "Country": "Brazil",
+      "State": "RJ",
+      "Shield": "RJ",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "vitoria",
+      "Name": "Vitória",
+      "Country": "Brazil",
+      "State": "BA",
+      "Shield": "BA",
+      "LeagueId": "bra-serie-a"
+    },
+    {
+      "Id": "america-mg",
+      "Name": "América-MG",
+      "Country": "Brazil",
+      "State": "",
+      "Shield": "AMÉR",
+      "LeagueId": "bra-serie-b"
+    },
+    {
+      "Id": "atletico-go",
+      "Name": "Atlético-GO",
+      "Country": "Brazil",
+      "State": "",
+      "Shield": "ATLÉ",
+      "LeagueId": "bra-serie-b"
+    },
+    {
+      "Id": "goias",
+      "Name": "Goiás",
+      "Country": "Brazil",
+      "State": "",
+      "Shield": "GOIÁ",
+      "LeagueId": "bra-serie-b"
+    },
+    {
+      "Id": "santos",
+      "Name": "Santos",
+      "Country": "Brazil",
+      "State": "",
+      "Shield": "SANT",
+      "LeagueId": "bra-serie-b"
+    }
+  ]
+}

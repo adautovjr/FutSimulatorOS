@@ -1,0 +1,30 @@
+{
+  "Leagues": [
+    {
+      "Id": "bra-serie-a",
+      "Name": "Brasileirão Série A",
+      "TeamIds": [
+        "athletico-pr",
+        "atletico-mg",
+        "bahia",
+        "botafogo",
+        "ceara",
+        "corinthians",
+        "criciuma",
+        "cruzeiro",
+        "cuiaba",
+        "flamengo",
+        "fluminense",
+        "fortaleza",
+        "gremio",
+        "internacional",
+        "juventude",
+        "palmeiras",
+        "red-bull-bragantino",
+        "sao-paulo",
+        "vasco",
+        "vitoria"
+      ]
+    }
+  ]
+}
