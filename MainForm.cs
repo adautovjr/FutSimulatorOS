@@ -61,7 +61,7 @@ namespace BrasfootCareer
         public MainForm()
         {
             Text = "Brasfoot Career";
-            Size = new Size(1100, 770);
+            Size = new Size(1300, 900);
             StartPosition = FormStartPosition.CenterScreen;
             Font = new Font("Segoe UI", 9F, FontStyle.Regular);
 
@@ -165,50 +165,50 @@ namespace BrasfootCareer
             lblLiveMinute = new Label
             {
                 Text = "Minuto: 0'",
-                Location = new Point(400, 120),
-                Size = new Size(560, 20),
+                Location = new Point(650, 120),
+                Size = new Size(630, 20),
                 Font = new Font("Segoe UI", 9F, FontStyle.Bold)
             };
 
             lblLivePossession = new Label
             {
                 Text = "Posse: 50% x 50%",
-                Location = new Point(400, 145),
-                Size = new Size(560, 20)
+                Location = new Point(650, 145),
+                Size = new Size(630, 20)
             };
 
             lblLiveShots = new Label
             {
                 Text = "Chutes: 0 x 0",
-                Location = new Point(400, 170),
-                Size = new Size(560, 20)
+                Location = new Point(650, 170),
+                Size = new Size(630, 20)
             };
 
             lblLiveCorners = new Label
             {
                 Text = "Escanteios: 0 x 0",
-                Location = new Point(400, 195),
-                Size = new Size(560, 20)
+                Location = new Point(650, 195),
+                Size = new Size(630, 20)
             };
 
             lblLiveFouls = new Label
             {
                 Text = "Faltas: 0 x 0",
-                Location = new Point(400, 220),
-                Size = new Size(560, 20)
+                Location = new Point(650, 220),
+                Size = new Size(630, 20)
             };
 
             lblLiveCards = new Label
             {
                 Text = "Cartões: 0/0 x 0/0",
-                Location = new Point(400, 245),
-                Size = new Size(560, 20)
+                Location = new Point(650, 245),
+                Size = new Size(630, 20)
             };
 
             panelSubstituicoes = new GroupBox
             {
-                Location = new Point(20, 490),
-                Size = new Size(360, 120),
+                Location = new Point(20, 780),
+                Size = new Size(610, 110),
                 Text = "Substituições",
                 Visible = false
             };
@@ -283,14 +283,14 @@ namespace BrasfootCareer
             var pnlLeft = new Panel
             {
                 Location = new Point(20, 120),
-                Size = new Size(360, 360),
+                Size = new Size(610, 650),
                 BorderStyle = BorderStyle.FixedSingle
             };
 
             lblNextHeader = new Label
             {
                 Location = new Point(10, 10),
-                Size = new Size(338, 30),
+                Size = new Size(588, 30),
                 Font = new Font("Segoe UI", 11F, FontStyle.Bold),
                 Text = "Próxima partida"
             };
@@ -298,23 +298,23 @@ namespace BrasfootCareer
             lblNextMeta = new Label
             {
                 Location = new Point(10, 45),
-                Size = new Size(338, 70),
+                Size = new Size(588, 65),
                 Font = new Font("Segoe UI", 9F),
                 Text = "Data:\nCompetição:\nEstádio:"
             };
 
             lblRosterHint = new Label
             {
-                Location = new Point(10, 125),
-                Size = new Size(338, 35),
+                Location = new Point(10, 115),
+                Size = new Size(588, 28),
                 ForeColor = Color.DimGray,
                 Text = "Escalação: marque 11 titulares antes de jogar a rodada."
             };
 
             dgvRoster = new DataGridView
             {
-                Location = new Point(10, 165),
-                Size = new Size(338, 180),
+                Location = new Point(10, 148),
+                Size = new Size(588, 488),
                 AllowUserToAddRows = false,
                 AllowUserToDeleteRows = false,
                 AllowUserToResizeRows = false,
@@ -325,21 +325,22 @@ namespace BrasfootCareer
                 MultiSelect = false,
                 Enabled = false
             };
+            dgvRoster.RowTemplate.Height = 22;
 
             var colPos = new DataGridViewTextBoxColumn { Name = "Pos", HeaderText = "Pos", Width = 40, ReadOnly = true };
-            var colNome = new DataGridViewTextBoxColumn { Name = "Nome", HeaderText = "Nome", Width = 120, ReadOnly = true };
-            var colOvr = new DataGridViewTextBoxColumn { Name = "OVR", HeaderText = "OVR", Width = 40, ReadOnly = true };
-            var colSpd = new DataGridViewTextBoxColumn { Name = "SPD", HeaderText = "SPD", Width = 40, ReadOnly = true };
-            var colSht = new DataGridViewTextBoxColumn { Name = "SHT", HeaderText = "SHT", Width = 40, ReadOnly = true };
-            var colPas = new DataGridViewTextBoxColumn { Name = "PAS", HeaderText = "PAS", Width = 40, ReadOnly = true };
-            var colDri = new DataGridViewTextBoxColumn { Name = "DRI", HeaderText = "DRI", Width = 40, ReadOnly = true };
-            var colDef = new DataGridViewTextBoxColumn { Name = "DEF", HeaderText = "DEF", Width = 40, ReadOnly = true };
-            var colSta = new DataGridViewTextBoxColumn { Name = "STA", HeaderText = "STA", Width = 40, ReadOnly = true };
+            var colNome = new DataGridViewTextBoxColumn { Name = "Nome", HeaderText = "Nome", Width = 145, ReadOnly = true };
+            var colOvr = new DataGridViewTextBoxColumn { Name = "OVR", HeaderText = "OVR", Width = 42, ReadOnly = true };
+            var colSpd = new DataGridViewTextBoxColumn { Name = "SPD", HeaderText = "SPD", Width = 42, ReadOnly = true };
+            var colSht = new DataGridViewTextBoxColumn { Name = "SHT", HeaderText = "SHT", Width = 42, ReadOnly = true };
+            var colPas = new DataGridViewTextBoxColumn { Name = "PAS", HeaderText = "PAS", Width = 42, ReadOnly = true };
+            var colDri = new DataGridViewTextBoxColumn { Name = "DRI", HeaderText = "DRI", Width = 42, ReadOnly = true };
+            var colDef = new DataGridViewTextBoxColumn { Name = "DEF", HeaderText = "DEF", Width = 42, ReadOnly = true };
+            var colSta = new DataGridViewTextBoxColumn { Name = "STA", HeaderText = "STA", Width = 42, ReadOnly = true };
             var colStatus = new DataGridViewComboBoxColumn
             {
                 Name = "Status",
                 HeaderText = "Status",
-                Width = 80,
+                Width = 100,
                 Items = { "Titular", "Reserva", "Não Convocado" },
                 FlatStyle = FlatStyle.Flat
             };
@@ -354,8 +355,8 @@ namespace BrasfootCareer
 
             txtLog = new TextBox
             {
-                Location = new Point(400, 275),
-                Size = new Size(560, 220),
+                Location = new Point(650, 275),
+                Size = new Size(630, 160),
                 Multiline = true,
                 ReadOnly = true,
                 ScrollBars = ScrollBars.Vertical,
@@ -364,14 +365,15 @@ namespace BrasfootCareer
 
             lstLiveEventLog = new ListBox
             {
-                Location = new Point(400, 250),
-                Size = new Size(560, 160)
+                Location = new Point(650, 275),
+                Size = new Size(630, 160),
+                Visible = false
             };
 
             lvTable = new ListView
             {
-                Location = new Point(400, 420),
-                Size = new Size(560, 320),
+                Location = new Point(650, 445),
+                Size = new Size(630, 435),
                 View = View.Details,
                 FullRowSelect = true,
                 GridLines = true,
@@ -605,6 +607,9 @@ namespace BrasfootCareer
             btnStartLiveMatch.Enabled = false;
             dgvRoster.Enabled = false;
 
+            txtLog.Visible = false;
+            lstLiveEventLog.Visible = true;
+
             lblStatus.Text = "Partida ao vivo iniciada...";
             liveMatchTimer.Interval = GetSelectedLiveSpeedInterval();
             liveMatchTimer.Start();
@@ -651,6 +656,9 @@ namespace BrasfootCareer
                     cboTeams.Enabled = true;
                     return;
                 }
+
+                lstLiveEventLog.Visible = false;
+                txtLog.Visible = true;
 
                 UpdateNextMatchPanel();
                 lblStatus.Text = $"Rodada {roundNo} concluída. Prepare a próxima.";
